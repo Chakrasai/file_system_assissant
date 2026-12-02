@@ -1,0 +1,22 @@
+JULIAN ROSS
+Technical Project Coordinator
+Email: julian.ross@example.com
+
+SUMMARY
+Project coordinator experienced in organizing technical delivery across distributed teams.
+
+EXPERIENCE
+Technical Project Coordinator | Clearview Networks | 2022–Present
+- Coordinated release schedules and dependencies across three engineering teams.
+- Maintained project risks, decisions, and stakeholder updates.
+- Improved handoffs by introducing a concise release-readiness checklist.
+
+Project Assistant | Elm Grove Services | 2020–2022
+- Scheduled project activities and tracked milestones and action items.
+- Prepared status reports and supported retrospectives.
+
+SKILLS
+Project coordination, Agile, documentation, Jira, risk tracking, stakeholder communication
+
+EDUCATION
+B.A. Communications | Brookfield College | 2020

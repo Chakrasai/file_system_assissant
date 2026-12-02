@@ -1,0 +1,22 @@
+MATEO GARCIA
+Frontend Developer
+Email: mateo.garcia@example.com
+
+SUMMARY
+Frontend developer focused on accessible, responsive web applications and thoughtful user experiences.
+
+EXPERIENCE
+Frontend Developer | Brightpath Studio | 2021–Present
+- Built React and TypeScript interfaces for education and nonprofit clients.
+- Improved keyboard navigation and screen-reader labels across the component library.
+- Partnered with designers to standardize layouts and reusable components.
+
+Web Developer | Juniper Creative | 2019–2021
+- Delivered responsive websites using JavaScript, CSS, and HTML.
+- Maintained browser tests and fixed production UI issues.
+
+SKILLS
+JavaScript, TypeScript, React, HTML, CSS, accessibility, Playwright, Git
+
+EDUCATION
+B.A. Digital Media | Western Valley College | 2019

@@ -1,0 +1,22 @@
+LENA MORGAN
+Product Manager
+Email: lena.morgan@example.com
+
+SUMMARY
+Product manager experienced in discovery, roadmap planning, and cross-functional delivery.
+
+EXPERIENCE
+Product Manager | Fieldstone Apps | 2022–Present
+- Led discovery and prioritization for a workflow product serving small businesses.
+- Converted customer feedback and usage data into quarterly product plans.
+- Coordinated engineering, design, support, and marketing launch readiness.
+
+Associate Product Manager | Hearthside Digital | 2020–2022
+- Maintained product requirements and supported sprint planning.
+- Ran customer interviews and summarized insights for product teams.
+
+SKILLS
+Product strategy, user research, roadmaps, analytics, Agile, Jira, communication
+
+EDUCATION
+B.A. Economics | Pinecrest University | 2020

@@ -1,0 +1,22 @@
+NOAH KIM
+Cloud Operations Engineer
+Email: noah.kim@example.com
+
+SUMMARY
+Cloud operations engineer supporting secure, observable services and repeatable deployments.
+
+EXPERIENCE
+Cloud Operations Engineer | Silverline Software | 2021–Present
+- Maintained Azure infrastructure and deployment pipelines for production services.
+- Introduced infrastructure-as-code reviews and environment consistency checks.
+- Improved incident response by documenting runbooks and service ownership.
+
+Systems Administrator | Harborlight Media | 2019–2021
+- Managed Linux systems, backups, access controls, and monitoring.
+- Coordinated patching and investigated service availability issues.
+
+SKILLS
+Azure, Linux, Terraform, Docker, Kubernetes, GitHub Actions, monitoring, Python
+
+EDUCATION
+B.S. Information Systems | Summit College | 2019

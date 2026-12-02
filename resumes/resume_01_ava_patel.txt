@@ -1,0 +1,22 @@
+AVA PATEL
+Software Engineer
+Email: ava.patel@example.com
+
+SUMMARY
+Backend engineer with 5 years of experience building reliable Python services and REST APIs.
+
+EXPERIENCE
+Software Engineer | Northstar Systems | 2022–Present
+- Built Python and FastAPI services used by internal operations teams.
+- Reduced average API response time by 28% through query and caching improvements.
+- Added automated tests and CI checks for a 14-service platform.
+
+Associate Software Engineer | Cedar Labs | 2020–2022
+- Developed Django features for a small-business scheduling product.
+- Worked with product and design teams to ship customer-requested improvements.
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Redis, Docker, pytest, REST APIs
+
+EDUCATION
+B.S. Computer Science | Lakeview University | 2020

@@ -1,0 +1,22 @@
+PRIYA SHAH
+Data Analyst
+Email: priya.shah@example.com
+
+SUMMARY
+Data analyst with experience turning operational data into clear reporting and recommendations.
+
+EXPERIENCE
+Data Analyst | Bluefield Market | 2022–Present
+- Created SQL datasets and Power BI dashboards for sales and inventory teams.
+- Automated weekly reporting with Python, reducing manual preparation by 6 hours per week.
+- Presented trends and data-quality findings to business stakeholders.
+
+Reporting Analyst | Meadow Retail Group | 2020–2022
+- Reconciled source data and documented recurring reporting processes.
+- Helped managers evaluate store performance and seasonal demand.
+
+SKILLS
+SQL, Python, pandas, Power BI, Excel, data visualization, statistics
+
+EDUCATION
+B.S. Applied Mathematics | Greenridge University | 2020

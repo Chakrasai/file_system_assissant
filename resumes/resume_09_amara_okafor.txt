@@ -1,0 +1,22 @@
+AMARA OKAFOR
+Machine Learning Engineer
+Email: amara.okafor@example.com
+
+SUMMARY
+Machine learning engineer with experience prototyping models and production data pipelines.
+
+EXPERIENCE
+Machine Learning Engineer | Ember Analytics | 2022–Present
+- Built Python pipelines to prepare and validate customer-event data.
+- Evaluated classification models and documented performance trade-offs.
+- Partnered with platform engineers to package batch inference jobs.
+
+Data Scientist | Willow Insights | 2020–2022
+- Explored product datasets and communicated findings to business teams.
+- Maintained reproducible notebooks and model evaluation reports.
+
+SKILLS
+Python, scikit-learn, pandas, SQL, machine learning, model evaluation, Docker
+
+EDUCATION
+M.S. Data Science | Northbridge University | 2020

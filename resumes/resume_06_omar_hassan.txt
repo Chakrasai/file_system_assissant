@@ -1,0 +1,22 @@
+OMAR HASSAN
+QA Automation Engineer
+Email: omar.hassan@example.com
+
+SUMMARY
+Quality engineer building maintainable automated tests for web applications and APIs.
+
+EXPERIENCE
+QA Automation Engineer | Redwood Commerce | 2021–Present
+- Created Playwright end-to-end tests for checkout and account workflows.
+- Added API contract checks to CI, catching regressions before release.
+- Worked with developers to improve defect reproduction and test coverage.
+
+Test Engineer | Cloudberry Works | 2019–2021
+- Wrote test plans and performed browser and mobile regression testing.
+- Tracked defects and verified fixes across release candidates.
+
+SKILLS
+Python, Playwright, pytest, REST APIs, Postman, SQL, CI/CD, test planning
+
+EDUCATION
+B.S. Software Engineering | Eastwood Institute | 2019

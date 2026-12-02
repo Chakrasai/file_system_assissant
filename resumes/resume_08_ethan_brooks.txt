@@ -1,0 +1,22 @@
+ETHAN BROOKS
+Java Software Developer
+Email: ethan.brooks@example.com
+
+SUMMARY
+Software developer building maintainable Java services and database-backed applications.
+
+EXPERIENCE
+Java Developer | Ironwood Logistics | 2021–Present
+- Implemented Spring Boot services for shipment tracking and partner integrations.
+- Tuned PostgreSQL queries for high-volume reporting endpoints.
+- Participated in code reviews and production support rotations.
+
+Junior Developer | Red Kite Technology | 2019–2021
+- Developed Java features and fixed defects in a business management application.
+- Wrote unit tests and updated technical documentation.
+
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Maven, REST, JUnit, Git
+
+EDUCATION
+B.S. Computer Engineering | Riverbend University | 2019

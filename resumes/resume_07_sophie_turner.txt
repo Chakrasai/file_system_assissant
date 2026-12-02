@@ -1,0 +1,22 @@
+SOPHIE TURNER
+UX Designer
+Email: sophie.turner@example.com
+
+SUMMARY
+UX designer helping teams translate user needs into clear, inclusive digital products.
+
+EXPERIENCE
+UX Designer | Wildwood Health Tech | 2022–Present
+- Conducted interviews and usability studies for appointment-booking workflows.
+- Created journey maps, wireframes, and interactive prototypes.
+- Collaborated with engineering to review implementation and accessibility.
+
+Product Designer | Maple Street Design | 2020–2022
+- Designed web experiences for early-stage software companies.
+- Maintained shared Figma components and documented design decisions.
+
+SKILLS
+Figma, prototyping, usability testing, information architecture, accessibility, research
+
+EDUCATION
+B.Des. Interaction Design | Coastal Arts University | 2020
